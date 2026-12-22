@@ -1,5 +1,7 @@
 # Dockerless Provider for Devsy
 
+> Development has moved to [devsy-org/providers](https://github.com/devsy-org/providers/tree/main/dockerless). This repository only hosts releases. Open issues and pull requests there.
+
 Dockerless provider is useful for situations where you don't have Docker or Podman
 installed, you're on Linux, and you still want to use Devcontainers.
 
